@@ -114,5 +114,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 10.0
+  },
+  {
+    "keyword": "best LED face mask for home use",
+    "title": "Best LED Face Mask for Home Use: Two Options Compared",
+    "description": "Learn how to pick the best LED face mask for home use, compare two verified FAQ models, and review trade-offs, limits and buying checks before you shop.",
+    "file": "best-led-face-mask-for-home-use.html",
+    "date": "2026-12-05",
+    "archetype": "best_products",
+    "archetype_confidence": 0.81,
+    "risk_level": "medium",
+    "requires_human_review": true,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.41
   }
 ]
