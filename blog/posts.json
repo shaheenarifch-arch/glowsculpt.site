@@ -142,5 +142,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.26
+  },
+  {
+    "keyword": "how to put on glueless wig",
+    "title": "How to Put On Glueless Wig: Beginner Step-by-Step",
+    "description": "Learn how to put on glueless wig the right way: prep your hair, position the cap, adjust the straps and fix common fit problems step by step.",
+    "file": "how-to-put-on-glueless-wig.html",
+    "date": "2026-12-12",
+    "archetype": "how_to",
+    "archetype_confidence": 0.78,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 8.96
   }
 ]
