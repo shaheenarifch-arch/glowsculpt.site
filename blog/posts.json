@@ -128,5 +128,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.41
+  },
+  {
+    "keyword": "peel off face mask vs sheet mask",
+    "title": "Peel Off Face Mask vs Sheet Mask: How to Choose",
+    "description": "Peel off face mask vs sheet mask: compare how each works, who each suits, key limits and how to choose, with FOREO and Dr. Speron's examples.",
+    "file": "peel-off-face-mask-vs-sheet-mask.html",
+    "date": "2026-12-21",
+    "archetype": "comparison",
+    "archetype_confidence": 0.85,
+    "risk_level": "medium",
+    "requires_human_review": true,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.56
   }
 ]
