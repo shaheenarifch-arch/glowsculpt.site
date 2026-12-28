@@ -22,7 +22,7 @@ jobs:
           changed = 0
           for p in pathlib.Path(".").rglob("*.html"):
               rel = p.as_posix()
-              if any(part.startswith(".") or part == "node_modules" for part in p.parts) or skip.search(rel):
+              if any(part.startswith(".") or part == "node_modules" for part in p.parts) or skip.search(rel) or rel.startswith(("uae/", "saudi/")):  # US product carousel does not fit the Gulf pages
                   continue
               s = p.read_text(encoding="utf-8", errors="ignore")
               i = s.lower().rfind("</body>")
