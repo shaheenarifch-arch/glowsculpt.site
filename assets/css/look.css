@@ -1,0 +1,47 @@
+/* GlowSculpt shared look: fonts, header, footer and article pages. Linked on every page by tools/apply_look.py.
+   Help: https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties */
+@font-face{font-family:Gilda;src:url(/assets/fonts/gilda.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;src:url(/assets/fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:light;--ink:#2a1a22;--text:#2a1a22;--muted:#66545d;--bg:#fff;--card:#fff;--mist:#eef2f4;--soft:#f3f5f7;--line:#dcdfe4;--accent:#7d2f45;--accent-text:#7d2f45;--accent2:#7d2f45;--accent-fg:#fff;--rose:#7d2f45;--shadow:none;--font-body:Figtree,system-ui,sans-serif;--font-heading:Gilda,Georgia,serif}
+body{background:#fff;color:var(--ink);font-family:var(--font-body);font-size:17px;line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:var(--font-heading);font-weight:400;color:var(--ink);letter-spacing:-.01em;text-wrap:balance}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.gh{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:20px;padding:0 clamp(16px,3vw,44px);min-height:62px;background:#fff;border:0;border-bottom:1px solid var(--line)}
+.gh-logo{font:400 25px/1 var(--font-heading);color:var(--ink);text-decoration:none;padding:12px 0}
+.gh nav{display:flex;flex-wrap:nowrap;gap:4px;margin-left:auto}
+.gh nav a,.gh details a{color:var(--ink);text-decoration:none;font-weight:500;font-size:16px;padding:11px 12px;border-radius:8px}
+.gh nav a:hover,.gh details a:hover{background:var(--mist)}
+.gh details{display:none;margin-left:auto;position:relative}
+.gh summary{list-style:none;cursor:pointer;font-weight:600;padding:10px 16px;border:1px solid var(--ink);border-radius:8px}
+.gh summary::-webkit-details-marker{display:none}
+.gh details div{position:absolute;right:0;top:calc(100% + 8px);display:grid;min-width:230px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 40px rgba(42,26,34,.16)}
+@media(max-width:940px){.gh nav{display:none}.gh details{display:block}}
+/* article and information pages */
+main a{color:var(--accent)}
+.site-shell{padding-top:34px}
+.site-shell>.article-card,.article-card{border:0;border-radius:0;box-shadow:none;padding:0;background:none}
+.site-shell .article-card>h1,main>.wrap>h1{font-size:clamp(36px,5.6vw,66px);line-height:1.04;letter-spacing:-.015em;margin:.25em 0 .4em;max-width:18ch}
+main h2{font-size:clamp(26px,3.2vw,36px);line-height:1.15;letter-spacing:-.01em}
+main h3{font-size:21px;line-height:1.3}
+main p,main li{color:var(--ink)}main .meta,main .byline,main .muted,main .health-note,main figcaption,main .disclosure{color:var(--muted)}
+main article p,main article li,main>.wrap>p,main>.wrap>ul{max-width:72ch}
+.hero-image{border-radius:10px;box-shadow:none;background:var(--mist)}
+main .box,main .toc,main aside{background:var(--soft);border:0;border-radius:12px}
+.toc a{text-decoration:none}.toc a:hover{text-decoration:underline}
+th{background:var(--mist)}table{border-radius:10px}
+main .gv-tag{background:var(--mist);color:var(--accent)}
+section:has(> h2[id^="quick-answer"]){background:#f8e9e5;border:0;border-radius:12px;padding:10px 24px 16px}
+#quick-answer,#at-a-glance,#how-to-choose,#limitations-and-checks,#bottom-line{color:var(--ink)}
+.pick a,.pick img{border-radius:12px}.pick-cta{color:var(--accent)}
+main .gx-btn{background:var(--accent);border-color:var(--accent);color:#fff}main .gx-btn.alt{background:#fff;color:var(--accent)}
+/* footer */
+body>footer,.fs-footer{margin-top:64px!important;padding:38px clamp(16px,3vw,44px) 20px!important;background:var(--ink);color:#f1e8ec;border:0!important;font-size:15px}
+body>footer .wrap{width:auto;max-width:1240px}
+body>footer a{color:#fff}body>footer p{color:#f1e8ec}
+.fs-strip,.fs-footer .fs-strip{max-width:1240px;border-color:rgba(255,255,255,.2)}
+.fs-nl button{background:#fff!important;color:var(--ink)!important;border-radius:8px!important}.fs-nl input[type=email]{border-radius:8px!important;border-color:#fff!important}
+.fs-consent,.fs-disclosure{opacity:1!important;font-size:14px!important;color:#e2d5db!important}
+.fs-disclosure{max-width:1240px!important}.fs-soc a{border-color:rgba(255,255,255,.4)!important}
+.gs-powered-by a{color:#2563EB!important}
+@media(max-width:700px){.site-shell{padding:22px 18px 40px}body{font-size:16.5px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
